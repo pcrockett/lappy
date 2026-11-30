@@ -3,26 +3,35 @@
 lockfile_version = 3
 
 [[tools.bitwarden]]
-version = "2026.10.1"
+version = "2026.11.0"
 backend = "aqua:bitwarden/clients"
 specifiers = ["latest"]
 
 [tools.bitwarden."platforms.linux-x64"]
-checksum = "sha256:eb09c3715291c21cf744819b873a255c1247b1b8b45bae138621a644ec7ad8f5"
-checksum_source = "mise-versions"
-url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.10.1/bw-linux-2026.10.1.zip"
-url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/688476344"
+checksum = "sha256:bfc7643cbc20f970bf04b994f96489703fcf77217a2384f1743e43848363b0ba"
+url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.0/bw-bit-linux-2026.11.0.zip"
+url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/768720724"
+
+[[tools.dprint]]
+version = "0.65.0"
+backend = "aqua:dprint/dprint"
+specifiers = ["latest"]
+
+[tools.dprint."platforms.linux-x64"]
+checksum = "sha256:d1aaf0c6d015931b860804eda5bf7fac9d29e2253351b7d6b0177e6b03a8776d"
+url = "https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/756773175"
+provenance = "github-attestations"
 
 [[tools."github:asciimoo/hister"]]
-version = "0.21.0"
+version = "0.22.0"
 backend = "github:asciimoo/hister"
 specifiers = ["latest"]
 
 [tools."github:asciimoo/hister"."platforms.linux-x64"]
-checksum = "sha256:0886c72db57e16f726af8dc5a072e5dacd4c5a4f9295ea131227210d2d2f8515"
-checksum_source = "mise-versions"
-url = "https://github.com/asciimoo/hister/releases/download/v0.21.0/hister_0.21.0_linux_amd64"
-url_api = "https://api.github.com/repos/asciimoo/hister/releases/assets/681045082"
+checksum = "sha256:e358b54b5e80e144e63ae600584953cbdaa52096812c896d94ac91078e7aad41"
+url = "https://github.com/asciimoo/hister/releases/download/v0.22.0/nogon_0.22.0_linux_amd64"
+url_api = "https://api.github.com/repos/asciimoo/hister/releases/assets/766853248"
 
 [[tools."github:dimo414/bkt"]]
 version = "0.8.2"
@@ -54,6 +63,16 @@ checksum = "sha256:d7c3f943aa56a8b7c4a5489e788e6f3b30922b2ec4157d71e6138b52de9aa
 url = "https://github.com/pasadoorian/fettle/releases/download/v1.21.0/fettle-1.21.0-linux-x86_64.tar.gz"
 url_api = "https://api.github.com/repos/pasadoorian/fettle/releases/assets/606086104"
 
+[[tools."github:pcrockett/badger"]]
+version = "0.2.1"
+backend = "github:pcrockett/badger"
+specifiers = ["v0.2.1"]
+
+[tools."github:pcrockett/badger"."platforms.linux-x64"]
+checksum = "sha256:aa8d0ef1d90c8ad36709170ce70858b8249f98a727307c4c08504dba8495253c"
+url = "https://github.com/pcrockett/badger/releases/download/v0.2.1/badger-x86_64-unknown-linux-musl"
+url_api = "https://api.github.com/repos/pcrockett/badger/releases/assets/811405777"
+
 [[tools."github:pcrockett/blarg"]]
 version = "0.7.3"
 backend = "github:pcrockett/blarg"
@@ -65,12 +84,12 @@ url = "https://github.com/pcrockett/blarg/releases/download/v0.7.3/blarg"
 url_api = "https://api.github.com/repos/pcrockett/blarg/releases/assets/711951950"
 
 [[tools.ruff]]
-version = "0.17.5"
+version = "0.17.6"
 backend = "aqua:astral-sh/ruff"
 specifiers = ["latest"]
 
 [tools.ruff."platforms.linux-x64"]
-checksum = "sha256:7d261fc981a784668e19e9fa6ad437bfd95b67f2dc263fc1eab87d54d72fcc90"
-url = "https://github.com/astral-sh/ruff/releases/download/0.17.5/ruff-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/740497139"
+checksum = "sha256:94b33791f48cd54ab35ad673a443a5c001d3e6d87effeaba9899070b700d45f3"
+url = "https://github.com/astral-sh/ruff/releases/download/0.17.6/ruff-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/768307340"
 provenance = "github-attestations"
