@@ -23,15 +23,15 @@ url = "https://github.com/dprint/dprint/releases/download/0.65.0/dprint-x86_64-u
 url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/756773175"
 provenance = "github-attestations"
 
-[[tools."github:asciimoo/hister"]]
+[[tools."github:asciimoo/nogon"]]
 version = "0.22.0"
-backend = "github:asciimoo/hister"
+backend = "github:asciimoo/nogon"
 specifiers = ["latest"]
 
-[tools."github:asciimoo/hister"."platforms.linux-x64"]
+[tools."github:asciimoo/nogon"."platforms.linux-x64"]
 checksum = "sha256:e358b54b5e80e144e63ae600584953cbdaa52096812c896d94ac91078e7aad41"
-url = "https://github.com/asciimoo/hister/releases/download/v0.22.0/nogon_0.22.0_linux_amd64"
-url_api = "https://api.github.com/repos/asciimoo/hister/releases/assets/766853248"
+url = "https://github.com/asciimoo/nogon/releases/download/v0.22.0/nogon_0.22.0_linux_amd64"
+url_api = "https://api.github.com/repos/asciimoo/nogon/releases/assets/766853248"
 
 [[tools."github:dimo414/bkt"]]
 version = "0.8.2"

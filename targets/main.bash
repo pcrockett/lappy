@@ -38,7 +38,7 @@ targets=(
   pim/main
   virt/main
   diagnostics/main
-  hister/main
+  nogon/main
   maint/main
 )
 

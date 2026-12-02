@@ -1,6 +1,6 @@
 #!/usr/bin/env blarg
 
-UNIT="hister.service"
+UNIT="nogon.service"
 
 depends_on installed configured service-installed
 

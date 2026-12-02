@@ -7,7 +7,7 @@ lockfile_platforms = ["linux-x64"]
 default_from = "debian:trixie-slim"
 
 [tools]
-"github:asciimoo/hister" = "latest"
+"github:asciimoo/nogon" = "latest"
 "github:dimo414/bkt" = "latest"
 "github:johnsideserf/siggy" = "latest"
 "github:pasadoorian/fettle" = "latest"

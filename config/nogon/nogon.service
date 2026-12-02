@@ -1,9 +1,9 @@
 [Unit]
-Description=Hister personal search engine service
+Description=Nogon personal search engine service
 
 [Service]
 Type=simple
-ExecStart=/usr/bin/mise exec -- hister listen
+ExecStart=/usr/bin/mise exec -- nogon listen
 Restart=on-failure
 NoNewPrivileges=true
 UMask=0077

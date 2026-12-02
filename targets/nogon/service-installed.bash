@@ -1,7 +1,7 @@
 #!/usr/bin/env blarg
 
-REPO_PATH="${BLARG_MODULE_DIR}/config/hister/hister.service"
-SYSTEM_PATH=~/.config/systemd/user/hister.service
+REPO_PATH="${BLARG_MODULE_DIR}/config/nogon/nogon.service"
+SYSTEM_PATH=~/.config/systemd/user/nogon.service
 
 satisfied_if() {
   test_symlink "${REPO_PATH}" "${SYSTEM_PATH}"
