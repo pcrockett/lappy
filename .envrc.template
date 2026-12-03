@@ -12,13 +12,11 @@ EOF
 export SIGNAL_PHONE_NUMBER="+XXXXXXXXXXX"
 export PRINTER_IP_ADDRESS="xxx.xxx.xxx.xxx"
 export SCANNER_IP_ADDRESS="${PRINTER_IP_ADDRESS}"
-export COOLIFY_IP_ADDRESS="xxx.xxx.xxx.xxx"
-export NOGON_IP_ADDRESS="${COOLIFY_IP_ADDRESS}"
 export KHAL_DEFAULT_CALENDAR="phil"
 export HOMELAB_VMHOST_HOSTNAME="TODO"
 export PACMAN_REPOSITORY_REGION="Germany"  # use `reflector --list-countries` for comprehensive list
 
-export NOGON_ACCESS_TOKEN="" # populate with `python -c "import secrets; print(secrets.token_urlsafe(32))"`
+export NOGON_SERVER_BASE_URL="TODO"
 export NOGON_INDEXER_SETTINGS="
 indexer:
   detect_languages: true

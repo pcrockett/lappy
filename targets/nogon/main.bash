@@ -1,7 +1,8 @@
 #!/usr/bin/env blarg
 
 targets=(
-  service-started
+  installed
+  configured
 )
 
 depends_on "${targets[@]}"

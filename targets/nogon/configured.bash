@@ -13,10 +13,13 @@ satisfied_if() {
 }
 
 apply() {
-  test "${NOGON_ACCESS_TOKEN:-}" != "" \
-    || panic "Must specify NOGON_ACCESS_TOKEN env variable."
 
-  template_render "${REPO_CONFIG_DIR}/${FILE_NAME}.template"
+  satisfy bitwarden/synced
+  load_bw_item nogon
+
+  NOGON_ACCESS_TOKEN="$(bw_password)" \
+  NOGON_SERVER_BASE_URL="${NOGON_SERVER_BASE_URL:?must specify env var}" \
+    template_render "${REPO_CONFIG_DIR}/${FILE_NAME}.template"
   mkdir --mode u=rwx,g=rx,o=rx --parent "${SYSTEM_CONFIG_DIR}"
   mkdir --mode u=rwx,g=,o= --parent "${HOME}/.local/share/nogon"
   install --mode u=rw,g=,o= "${REPO_CONFIG_DIR}/${FILE_NAME}" "${SYSTEM_CONFIG_DIR}/${FILE_NAME}"

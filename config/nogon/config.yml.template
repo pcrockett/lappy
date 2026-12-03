@@ -1,25 +1,8 @@
 app:
-  directory: ${HOME}/.local/share/nogon
-  title: Nogon
-  subtitle: Your own search engine
   search_url: https://kagi.com/search?q={query}
   access_token: "${NOGON_ACCESS_TOKEN}"
-  user_handling: false
-  public: false
-  log_level: info
-  log_file: ""
-  log_format: "text"
-  debug_sql: false
-  open_results_on_new_tab: false
-  redirect_on_no_results: true
-  display_extractor_config: false
-  disable_previews: false
 server:
-  address: 127.0.0.1:4433
-  base_url: ""
-  database: db.sqlite3
-  oauth: {}
-  oauth_only: false
+  base_url: "${NOGON_SERVER_BASE_URL}"
 ${NOGON_INDEXER_SETTINGS}
 crawler:
   timeout: 5
