@@ -3,14 +3,14 @@
 lockfile_version = 3
 
 [[tools.bitwarden]]
-version = "2026.11.0"
+version = "2026.11.1"
 backend = "aqua:bitwarden/clients"
 specifiers = ["latest"]
 
 [tools.bitwarden."platforms.linux-x64"]
-checksum = "sha256:bfc7643cbc20f970bf04b994f96489703fcf77217a2384f1743e43848363b0ba"
-url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.0/bw-bit-linux-2026.11.0.zip"
-url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/768720724"
+checksum = "sha256:4c074b8d7a4365075d6628a224f65f29e6797d806b0896850973997464346622"
+url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-linux-2026.11.1.zip"
+url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/788252334"
 
 [[tools.dprint]]
 version = "0.65.0"
@@ -53,6 +53,16 @@ checksum = "sha256:586d35c7bdb4e71bea54927dc5a7e05a7793093c474bdc9036e86b0b9413f
 url = "https://github.com/johnsideserf/siggy/releases/download/v1.15.0/siggy-v1.15.0-x86_64-unknown-linux-gnu.tar.gz"
 url_api = "https://api.github.com/repos/johnsideserf/siggy/releases/assets/541770181"
 
+[[tools."github:librespeed/speedtest-cli"]]
+version = "1.0.15"
+backend = "github:librespeed/speedtest-cli"
+specifiers = ["latest"]
+
+[tools."github:librespeed/speedtest-cli"."platforms.linux-x64"]
+checksum = "sha256:78c94e6e9cdd69bc4c3fb393ef12a132363a0e9b3f725c5cfd193de5b66e11de"
+url = "https://github.com/librespeed/speedtest-cli/releases/download/v1.0.15/librespeed-cli_1.0.15_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/librespeed/speedtest-cli/releases/assets/757608809"
+
 [[tools."github:pasadoorian/fettle"]]
 version = "1.21.0"
 backend = "github:pasadoorian/fettle"
@@ -82,6 +92,17 @@ specifiers = ["latest"]
 checksum = "sha256:54371b40c37083023d5e7101c39e3af18417863a72a68c8585244708145628d1"
 url = "https://github.com/pcrockett/blarg/releases/download/v0.7.3/blarg"
 url_api = "https://api.github.com/repos/pcrockett/blarg/releases/assets/711951950"
+
+[[tools."github:stepchowfun/tagref"]]
+version = "1.14.0"
+backend = "github:stepchowfun/tagref"
+specifiers = ["latest"]
+
+[tools."github:stepchowfun/tagref"."platforms.linux-x64"]
+checksum = "sha256:2e325a785f07b99df90a848221ac40229b4444155c0418cebb2da7b1019971f2"
+checksum_source = "mise-versions"
+url = "https://github.com/stepchowfun/tagref/releases/download/v1.14.0/tagref-x86_64-unknown-linux-gnu"
+url_api = "https://api.github.com/repos/stepchowfun/tagref/releases/assets/581362834"
 
 [[tools.ruff]]
 version = "0.17.6"

@@ -7,8 +7,6 @@ targets=(
   git-main-installed
   fzman-installed
   pubip-installed
-  librespeed-cli-installed
-  tagref-installed
   alacritty-configured
   srch-installed
   starship-configured
