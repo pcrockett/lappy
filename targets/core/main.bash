@@ -15,6 +15,7 @@ targets=(
   sudo-configured
   net-tools-installed
   updater-installed
+  sysctl-configured
 )
 
 depends_on "${targets[@]}"
