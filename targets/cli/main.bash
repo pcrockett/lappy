@@ -8,7 +8,6 @@ targets=(
   fzman-installed
   pubip-installed
   alacritty-configured
-  srch-installed
   starship-configured
   fzmake-installed
   archwiki-installed
