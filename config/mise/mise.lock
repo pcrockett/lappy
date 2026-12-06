@@ -93,6 +93,16 @@ checksum = "sha256:54371b40c37083023d5e7101c39e3af18417863a72a68c858524470814562
 url = "https://github.com/pcrockett/blarg/releases/download/v0.7.3/blarg"
 url_api = "https://api.github.com/repos/pcrockett/blarg/releases/assets/711951950"
 
+[[tools."github:pcrockett/gramps"]]
+version = "0.3.4"
+backend = "github:pcrockett/gramps"
+specifiers = ["latest"]
+
+[tools."github:pcrockett/gramps"."platforms.linux-x64"]
+checksum = "sha256:8bd52711539fbbf92e7366e72627ec7381c3b4ecb47930fb783c4299e7656e27"
+url = "https://github.com/pcrockett/gramps/releases/download/v0.3.4/gramps"
+url_api = "https://api.github.com/repos/pcrockett/gramps/releases/assets/406616838"
+
 [[tools."github:simplex-chat/simplex-chat"]]
 version = "7.1.5"
 backend = "github:simplex-chat/simplex-chat"
