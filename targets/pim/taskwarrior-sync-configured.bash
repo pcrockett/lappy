@@ -11,7 +11,7 @@ satisfied_if() {
 
 apply() {
   satisfy bitwarden/synced
-  load_bw_item beekrpad.taskwarrior
+  bw_load_item beekrpad.taskwarrior
 
   TASKWARRIOR_SYNC_ENCRYPTION_SECRET="$(bw_value encryption-secret)" \
   TASKWARRIOR_SYNC_URL="$(bw_value sync-url)" \

@@ -8,7 +8,7 @@ satisfied_if() {
 
 apply() {
   satisfy bitwarden/synced
-  load_bw_item atuin
+  bw_load_item atuin
   atuin login \
     --username "$(bw_username)" \
     --password "$(bw_password)" \

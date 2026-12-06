@@ -12,7 +12,7 @@ satisfied_if() {
 
 apply() {
   satisfy bitwarden/synced
-  load_bw_item beekrpad.aerc.personal
+  bw_load_item beekrpad.aerc.personal
 
   PERSONAL_EMAIL_ACCT_NAME="$(bw_value account-name)" \
   PERSONAL_EMAIL_IMAP="$(bw_value imap)" \

@@ -15,7 +15,7 @@ satisfied_if() {
 apply() {
 
   satisfy bitwarden/synced
-  load_bw_item nogon
+  bw_load_item nogon
 
   NOGON_ACCESS_TOKEN="$(bw_password)" \
   NOGON_SERVER_BASE_URL="${NOGON_SERVER_BASE_URL:?must specify env var}" \

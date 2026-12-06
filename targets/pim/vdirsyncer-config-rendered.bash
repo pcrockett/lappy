@@ -13,7 +13,7 @@ satisfied_if() {
 
 apply() {
   satisfy bitwarden/synced
-  load_bw_item beekrpad.vdirsyncer
+  bw_load_item beekrpad.vdirsyncer
 
   FASTMAIL_USER_ACCT="$(bw_value fastmail-user)" \
   FASTMAIL_CALDAV_PASSWORD="$(bw_value caldav-password)" \
