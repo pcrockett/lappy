@@ -44,14 +44,14 @@ url = "https://github.com/dimo414/bkt/releases/download/0.8.2/bkt.v0.8.2.x86_64-
 url_api = "https://api.github.com/repos/dimo414/bkt/releases/assets/202942626"
 
 [[tools."github:johnsideserf/siggy"]]
-version = "1.15.0"
+version = "1.16.1"
 backend = "github:johnsideserf/siggy"
-specifiers = ["latest"]
+specifiers = ["1.16.1"]
 
 [tools."github:johnsideserf/siggy"."platforms.linux-x64"]
-checksum = "sha256:586d35c7bdb4e71bea54927dc5a7e05a7793093c474bdc9036e86b0b9413fc7e"
-url = "https://github.com/johnsideserf/siggy/releases/download/v1.15.0/siggy-v1.15.0-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/johnsideserf/siggy/releases/assets/541770181"
+checksum = "sha256:bbef780ff300c007a72c980103cf996d14b203fe4cfe61e39ff870d771b0ae53"
+url = "https://github.com/johnsideserf/siggy/releases/download/v1.16.1/siggy-v1.16.1-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/johnsideserf/siggy/releases/assets/818883215"
 
 [[tools."github:librespeed/speedtest-cli"]]
 version = "1.0.15"

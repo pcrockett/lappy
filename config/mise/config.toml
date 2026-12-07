@@ -9,7 +9,7 @@ default_from = "debian:trixie-slim"
 [tools]
 "github:asciimoo/nogon" = "latest"
 "github:dimo414/bkt" = "latest"
-"github:johnsideserf/siggy" = "latest"
+"github:johnsideserf/siggy" = "1.16.1"
 "github:librespeed/speedtest-cli" = "latest"
 "github:pasadoorian/fettle" = "latest"
 "github:pcrockett/badger" = "v0.2.1"
