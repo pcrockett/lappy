@@ -1,3 +1,7 @@
 Host ${HOMELAB_VMHOST_HOSTNAME}
     HostName ${HOMELAB_VMHOST_IP}
     User ${USER}
+
+Host scratch
+    RemoteCommand /home/${USER}/.local/share/mise/installs/herdr/latest/herdr
+    RequestTTY yes

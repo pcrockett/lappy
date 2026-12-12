@@ -11,6 +11,7 @@ __get_template_output_file() {
   local template="${1}" output_dir output
   output_dir="$(dirname "${template}")"
   output="${output_dir}/$(basename "${template}" "${__TEMPLATE_EXTENSION}")"
+  test "${output}" == "${template}" && panic "invalid template name: '${template}'"
   echo "${output}"
 }
 
@@ -23,12 +24,20 @@ template_was_rendered() {
   test -f "${output}" || return 1
   output_modified="$(file_timestamp "${output}")"
   template_modified="$(file_timestamp "${template}")"
-  test "${template_modified}" -lt "${output_modified}"
+  test "${template_modified}" -le "${output_modified}"
 }
 
 template_render() {
-  local template="${1}" mask="${2:-u=rw,g=,o=}" output
-  __validate_template_file_name "${template}"
-  output="$(__get_template_output_file "${template}")"
-  with-umask "${mask}" envsubst <"${template}" >"${output}"
+  local template_file="${1}" mask="${2:-u=rw,g=,o=}" output_file output tmp
+  __validate_template_file_name "${template_file}" || return
+  output_file="$(__get_template_output_file "${template_file}")" || return
+
+  # output has intentionally stripped whitespace at end
+  output="$(envsubst <"${template_file}")" || return
+
+  tmp="$(mktemp -- "${output_file}.tmp.XXXXXX")" || return
+  chmod -- "${mask}" "${tmp}" || return
+
+  printf "%s\n" "${output}" >"${tmp}" || return
+  mv -f -- "${tmp}" "${output_file}"
 }
