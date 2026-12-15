@@ -13,14 +13,14 @@ url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-
 url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/788252334"
 
 [[tools.dprint]]
-version = "0.66.1"
+version = "0.66.2"
 backend = "aqua:dprint/dprint"
 specifiers = ["latest"]
 
 [tools.dprint."platforms.linux-x64"]
-checksum = "sha256:6cdca80d5a49a2782c08200a74bdb95579140365fef24dd7c48242d31c3d2991"
-url = "https://github.com/dprint/dprint/releases/download/0.66.1/dprint-x86_64-unknown-linux-gnu.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/818551034"
+checksum = "sha256:3d2156e7b1efb45405257d55913d5ab640179673b9b10a4cd08dfea0c9f576d1"
+url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908210"
 provenance = "github-attestations"
 
 [[tools."github:asciimoo/nogon"]]
@@ -104,15 +104,14 @@ url = "https://github.com/pcrockett/gramps/releases/download/v0.3.4/gramps"
 url_api = "https://api.github.com/repos/pcrockett/gramps/releases/assets/406616838"
 
 [[tools."github:simplex-chat/simplex-chat"]]
-version = "7.1.5"
+version = "7.1.7"
 backend = "github:simplex-chat/simplex-chat"
 specifiers = ["latest"]
 
 [tools."github:simplex-chat/simplex-chat"."platforms.linux-x64"]
-checksum = "sha256:85a7ef602f208206103d8c072adb37b575ecc68b42fe68dad8c97afc3e510bf5"
-checksum_source = "mise-versions"
-url = "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-chat-ubuntu-22_04-x86_64"
-url_api = "https://api.github.com/repos/simplex-chat/simplex-chat/releases/assets/792002270"
+checksum = "sha256:5704a2ddaeb2431c554c53301f8d6c740dfb8332a86eec4b59e0d47f979fd64a"
+url = "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.7/simplex-chat-ubuntu-22_04-x86_64"
+url_api = "https://api.github.com/repos/simplex-chat/simplex-chat/releases/assets/845752870"
 
 [[tools."github:stepchowfun/tagref"]]
 version = "1.14.0"
@@ -148,12 +147,11 @@ url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/768307340
 provenance = "github-attestations"
 
 [[tools.rust-analyzer]]
-version = "2026-11-30"
+version = "2026-12-07"
 backend = "aqua:rust-lang/rust-analyzer"
 specifiers = ["latest"]
 
 [tools.rust-analyzer."platforms.linux-x64"]
-checksum = "sha256:15adb90cfe2abc96b96806de31f644e3230cc47e632c3da9af1912d0f53f1ba7"
-checksum_source = "mise-versions"
-url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-11-30/rust-analyzer-x86_64-unknown-linux-gnu.gz"
-url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/811593500"
+checksum = "sha256:d31e5f520870877b137d24ea24bc6764d4bc901758b95d84bbd2c5292da8bb9f"
+url = "https://github.com/rust-lang/rust-analyzer/releases/download/2026-12-07/rust-analyzer-x86_64-unknown-linux-gnu.gz"
+url_api = "https://api.github.com/repos/rust-lang/rust-analyzer/releases/assets/844506987"
