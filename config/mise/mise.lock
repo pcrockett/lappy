@@ -3,24 +3,24 @@
 lockfile_version = 5
 
 [[tools.bitwarden]]
-version = "2026.11.1"
+version = "2026.11.2"
 backend = "aqua:bitwarden/clients"
 specifiers = ["latest"]
 
 [tools.bitwarden."platforms.linux-x64"]
-checksum = "sha256:4c074b8d7a4365075d6628a224f65f29e6797d806b0896850973997464346622"
-url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.1/bw-bit-linux-2026.11.1.zip"
-url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/788252334"
+checksum = "sha256:977bd4e52e0164285cd0567fc1767d5ce768eb325ca3cf6fde07ae0782f480c1"
+url = "https://github.com/bitwarden/clients/releases/download/cli-v2026.11.2/bw-bit-linux-2026.11.2.zip"
+url_api = "https://api.github.com/repos/bitwarden/clients/releases/assets/862253436"
 
 [[tools.dprint]]
-version = "0.66.2"
+version = "0.67.1"
 backend = "aqua:dprint/dprint"
 specifiers = ["latest"]
 
 [tools.dprint."platforms.linux-x64"]
-checksum = "sha256:3d2156e7b1efb45405257d55913d5ab640179673b9b10a4cd08dfea0c9f576d1"
-url = "https://github.com/dprint/dprint/releases/download/0.66.2/dprint-x86_64-unknown-linux-gnu.zip"
-url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/842908210"
+checksum = "sha256:86871d5d944a9bd8d8827226ccf9620aa02c8e8165f98c1e6199a301ebb6e44b"
+url = "https://github.com/dprint/dprint/releases/download/0.67.1/dprint-x86_64-unknown-linux-gnu.zip"
+url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/872117657"
 provenance = "github-attestations"
 
 [[tools."github:asciimoo/nogon"]]
@@ -64,14 +64,14 @@ url = "https://github.com/librespeed/speedtest-cli/releases/download/v1.0.15/lib
 url_api = "https://api.github.com/repos/librespeed/speedtest-cli/releases/assets/757608809"
 
 [[tools."github:pasadoorian/fettle"]]
-version = "1.21.0"
+version = "1.24.0"
 backend = "github:pasadoorian/fettle"
 specifiers = ["latest"]
 
 [tools."github:pasadoorian/fettle"."platforms.linux-x64"]
-checksum = "sha256:d7c3f943aa56a8b7c4a5489e788e6f3b30922b2ec4157d71e6138b52de9aae7e"
-url = "https://github.com/pasadoorian/fettle/releases/download/v1.21.0/fettle-1.21.0-linux-x86_64.tar.gz"
-url_api = "https://api.github.com/repos/pasadoorian/fettle/releases/assets/606086104"
+checksum = "sha256:42d05e378d4b8e8e6f1fc1219cf72b171eba1d0690f3b53eb01120ab07bea808"
+url = "https://github.com/pasadoorian/fettle/releases/download/v1.24.0/fettle-1.24.0-linux-x86_64.tar.gz"
+url_api = "https://api.github.com/repos/pasadoorian/fettle/releases/assets/856949923"
 
 [[tools."github:pcrockett/badger"]]
 version = "0.2.1"
@@ -102,6 +102,17 @@ specifiers = ["latest"]
 checksum = "sha256:8bd52711539fbbf92e7366e72627ec7381c3b4ecb47930fb783c4299e7656e27"
 url = "https://github.com/pcrockett/gramps/releases/download/v0.3.4/gramps"
 url_api = "https://api.github.com/repos/pcrockett/gramps/releases/assets/406616838"
+
+[[tools."github:pcrockett/script-mcp"]]
+version = "0.1.0"
+backend = "github:pcrockett/script-mcp"
+specifiers = ["0.1.0"]
+
+[tools."github:pcrockett/script-mcp"."platforms.linux-x64"]
+checksum = "sha256:48c0dbba56799ef6fe62764b8ced7a43dce593588a83e807050afd5d85155576"
+checksum_source = "mise-versions"
+url = "https://github.com/pcrockett/script-mcp/releases/download/v0.1.0/script-mcp-linux-amd64"
+url_api = "https://api.github.com/repos/pcrockett/script-mcp/releases/assets/916149437"
 
 [[tools."github:simplex-chat/simplex-chat"]]
 version = "7.1.7"
@@ -136,14 +147,14 @@ url_api = "https://api.github.com/repos/jgm/pandoc/releases/assets/738063449"
 provenance = "github-attestations"
 
 [[tools.ruff]]
-version = "0.17.6"
+version = "0.17.7"
 backend = "aqua:astral-sh/ruff"
 specifiers = ["latest"]
 
 [tools.ruff."platforms.linux-x64"]
-checksum = "sha256:94b33791f48cd54ab35ad673a443a5c001d3e6d87effeaba9899070b700d45f3"
-url = "https://github.com/astral-sh/ruff/releases/download/0.17.6/ruff-x86_64-unknown-linux-gnu.tar.gz"
-url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/768307340"
+checksum = "sha256:1dedddb9cf7cf14b1e15192a5b8fc916a0fcab9517ada3a1a861f9cbcdd3a3cf"
+url = "https://github.com/astral-sh/ruff/releases/download/0.17.7/ruff-x86_64-unknown-linux-gnu.tar.gz"
+url_api = "https://api.github.com/repos/astral-sh/ruff/releases/assets/861230388"
 provenance = "github-attestations"
 
 [[tools.rust-analyzer]]
