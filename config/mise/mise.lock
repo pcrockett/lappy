@@ -104,15 +104,14 @@ url = "https://github.com/pcrockett/gramps/releases/download/v0.3.4/gramps"
 url_api = "https://api.github.com/repos/pcrockett/gramps/releases/assets/406616838"
 
 [[tools."github:pcrockett/script-mcp"]]
-version = "0.1.0"
+version = "0.2.0"
 backend = "github:pcrockett/script-mcp"
-specifiers = ["0.1.0"]
+specifiers = ["0.2.0"]
 
 [tools."github:pcrockett/script-mcp"."platforms.linux-x64"]
-checksum = "sha256:48c0dbba56799ef6fe62764b8ced7a43dce593588a83e807050afd5d85155576"
-checksum_source = "mise-versions"
-url = "https://github.com/pcrockett/script-mcp/releases/download/v0.1.0/script-mcp-linux-amd64"
-url_api = "https://api.github.com/repos/pcrockett/script-mcp/releases/assets/916149437"
+checksum = "sha256:0b5e4727c5f19555824db28c64b500f041a636c3d8e0f0346dc9702bf0a91eb0"
+url = "https://github.com/pcrockett/script-mcp/releases/download/v0.2.0/script-mcp-linux-amd64"
+url_api = "https://api.github.com/repos/pcrockett/script-mcp/releases/assets/917940876"
 
 [[tools."github:simplex-chat/simplex-chat"]]
 version = "7.1.7"
