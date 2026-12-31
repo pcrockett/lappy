@@ -4,7 +4,6 @@ enable_auto_approve = false
 bypass_tool_permissions = false
 outside_workdir = "deny"
 
-# Read-only GitHub operations without prompting.
 [tools.connector_github_app_search_repositories]
 permission = "always"
 
@@ -24,6 +23,12 @@ permission = "always"
 permission = "always"
 
 [tools.connector_github_app_search_pull_requests]
+permission = "always"
+
+[tools.connector_github_app_get_latest_release]
+permission = "always"
+
+[tools.connector_github_app_list_releases]
 permission = "always"
 
 [tools.web_search]
