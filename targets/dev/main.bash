@@ -9,6 +9,7 @@ targets=(
   android-tools-installed
   yamlfmt-installed
   deno-installed
+  vibe-configured
 )
 
 depends_on "${targets[@]}"

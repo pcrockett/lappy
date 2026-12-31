@@ -1,0 +1,36 @@
+theme = "auto"
+default_approval_policy = "ask"
+enable_auto_approve = false
+bypass_tool_permissions = false
+outside_workdir = "deny"
+
+# Read-only GitHub operations without prompting.
+[tools.connector_github_app_search_repositories]
+permission = "always"
+
+[tools.connector_github_app_search_code]
+permission = "always"
+
+[tools.connector_github_app_get_file_contents]
+permission = "always"
+
+[tools.connector_github_app_list_branches]
+permission = "always"
+
+[tools.connector_github_app_list_commits]
+permission = "always"
+
+[tools.connector_github_app_search_issues]
+permission = "always"
+
+[tools.connector_github_app_search_pull_requests]
+permission = "always"
+
+[tools.web_search]
+permission = "always"
+
+[tools.web_fetch]
+permission = "always"
+
+[tools.connector_web_search_open_url]
+permission = "always"

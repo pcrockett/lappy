@@ -24,14 +24,14 @@ url_api = "https://api.github.com/repos/dprint/dprint/releases/assets/917321795"
 provenance = "github-attestations"
 
 [[tools."github:asciimoo/nogon"]]
-version = "0.22.0"
+version = "0.23.0"
 backend = "github:asciimoo/nogon"
 specifiers = ["latest"]
 
 [tools."github:asciimoo/nogon"."platforms.linux-x64"]
-checksum = "sha256:e358b54b5e80e144e63ae600584953cbdaa52096812c896d94ac91078e7aad41"
-url = "https://github.com/asciimoo/nogon/releases/download/v0.22.0/nogon_0.22.0_linux_amd64"
-url_api = "https://api.github.com/repos/asciimoo/nogon/releases/assets/766853248"
+checksum = "sha256:2137b25de66629bf77e7700c23917be7ae167b43572c834452cfba295c7c6eea"
+url = "https://github.com/asciimoo/nogon/releases/download/v0.23.0/nogon_0.23.0_linux_amd64"
+url_api = "https://api.github.com/repos/asciimoo/nogon/releases/assets/928732657"
 
 [[tools."github:dimo414/bkt"]]
 version = "0.8.2"
@@ -143,6 +143,12 @@ checksum = "sha256:b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0d
 url = "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-linux-amd64.tar.gz"
 url_api = "https://api.github.com/repos/jgm/pandoc/releases/assets/894580987"
 provenance = "github-attestations"
+
+[[tools."pypi:mistral-vibe"]]
+version = "3.2.9"
+backend = "pypi:mistral-vibe"
+specifiers = ["latest"]
+uv = { path = "locks/pypi-mistral-vibe/3.2.9", digest = "sha256:87f4e221104bbf616568785c10f28f9e6397fe26b96afff297982a40beefd604" }
 
 [[tools.ruff]]
 version = "0.17.8"
